@@ -1,0 +1,7 @@
+export { cartPage } from './CartPage'
+export { checkoutCompletePage } from './CheckoutCompletePage'
+export { checkoutInformationPage } from './CheckoutInformationPage'
+export { checkoutOverviewPage } from './CheckoutOverviewPage'
+export { header } from './components/Header'
+export { inventoryPage } from './InventoryPage'
+export { loginPage } from './LoginPage'
